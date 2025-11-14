@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Contoh override di file CSS global */
+.swal2-container {
+  z-index: 99999 !important;
+}
+
+[data-radix-popper-content-wrapper] [data-highlighted] {
+  outline: none !important;
+  border: none !important;
+}
+
+*:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
